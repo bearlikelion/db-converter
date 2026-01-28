@@ -6,6 +6,8 @@
 
 #include <spdlog/spdlog.h>
 
+#include <algorithm>
+
 using namespace xray_re;
 
 extern bool m_debug;
